@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+@theme {
+  --font-prompt: 'Prompt', sans-serif;
+}
+
+html, body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  min-height: 100%;
+}
+
+* {
+  font-family: 'Prompt', sans-serif;
+}
